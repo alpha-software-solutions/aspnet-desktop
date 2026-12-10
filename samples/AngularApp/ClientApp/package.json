@@ -9,10 +9,10 @@
     "watch": "ng build --watch --configuration development"
   },
   "dependencies": {
-    "@angular/common": "^22.3.0",
+    "@angular/common": "^22.3.2",
     "@angular/compiler": "^22.3.0",
     "@angular/core": "^22.3.0",
-    "@angular/forms": "^22.3.0",
+    "@angular/forms": "^22.3.2",
     "@angular/platform-browser": "^22.3.0",
     "@alpha-software/aspnetdesktop-client": "*",
     "rxjs": "~7.8.0",
@@ -21,7 +21,7 @@
   "devDependencies": {
     "@angular/build": "^22.3.0",
     "@angular/cli": "^22.3.0",
-    "@angular/compiler-cli": "^22.2.6",
+    "@angular/compiler-cli": "^22.3.2",
     "typescript": "~6.0.0"
   },
   "overrides": {
