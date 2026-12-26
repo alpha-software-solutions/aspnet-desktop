@@ -83,9 +83,9 @@
     }
   },
   "devDependencies": {
-    "@angular/common": "^22.3.2",
-    "@angular/compiler": "^22.3.0",
-    "@angular/core": "^22.3.0",
+    "@angular/common": "^22.3.3",
+    "@angular/compiler": "^22.3.3",
+    "@angular/core": "^22.3.3",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "react": "^19.3.1",
