@@ -4,7 +4,7 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- Windows -->
-    <PackageVersion Include="Microsoft.Web.WebView2" Version="1.0.4402.50" />
+    <PackageVersion Include="Microsoft.Web.WebView2" Version="1.0.4443.33" />
     <!-- Linux -->
     <PackageVersion Include="GirCore.Gtk-4.0" Version="0.8.1" />
     <PackageVersion Include="GirCore.WebKit-6.0" Version="0.8.1" />
